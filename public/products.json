@@ -1,0 +1,10 @@
+[
+  { "id": "1", "title": "Вкусный бургер", "category": "burgers", "price": 120, "isAvailable": true, "image": "/images/Product1.png", "description": "Сочный бургер" },
+  { "id": "2", "title": "Картошка фри", "category": "snacks", "price": 100, "isAvailable": true, "image": "/images/Product2.png", "description": "Хрустящая" },
+  { "id": "3", "title": "Хрустящие нагетсы", "category": "snacks", "price": 69, "isAvailable": true, "image": "/images/Product3.png", "description": "Нежные" },
+  { "id": "4", "title": "Нежный милкшейк", "category": "drinks", "price": 250, "isAvailable": true, "image": "/images/Product4.png", "description": "Сливочный" },
+  { "id": "5", "title": "Пицца маргарита", "category": "pizza", "price": 300, "isAvailable": true, "image": "/images/Product5.png", "description": "Классика" },
+  { "id": "6", "title": "Большой сэндвич", "category": "burgers", "price": 250, "isAvailable": true, "image": "/images/Product6.png", "description": "Многослойный" },
+  { "id": "7", "title": "Кока кола", "category": "drinks", "price": 129, "isAvailable": true, "image": "/images/Product7.png", "description": "Освежающий" },
+  { "id": "8", "title": "Томатный соус", "category": "snacks", "price": 65, "isAvailable": false, "image": "/images/Product8.png", "description": "Густой" }
+]
